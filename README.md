@@ -1,4 +1,4 @@
-# GraphMind
+# GraphBRAIN: Graph-Based Regression and AI for Neurobehavioral Networks
 
 Graph Neural Network regression pipeline for predicting behavioral outcomes
 (cognitive and hearing scores) from resting-state functional brain connectivity
